@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Enquiry Form</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="h">
+    <nav class="navi">
+    <h1>Welcome to SNS College of Technology</h1>
+    </nav>
+  </header>
+  <h2>Enter Your Details Here</h2>
+  <form id="collegeForm">
+    <label for="name">Name:</label>
+    <input type="text" name="name" placeholder="Name" required>
+    <label for="email">Email:</label>
+    <input type="email" name="email" placeholder="Email" required>
+    <label for="course">Course:</label>
+    <input type="text" name="course" placeholder="Course" required>
+    <label for="marks">Marks:</label>
+    <textarea name="message" placeholder="Enter Your Marks Here" required></textarea>
+    <button type="submit">Submit</button>
+    <div id="status"></div>
+  </form>
+  <script src="./script.js"></script>
+</body>
+</html>
